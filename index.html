@@ -4,16 +4,133 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Odin Sign-up Form</title>
     <link rel="stylesheet" href="./css/signup.css">
-    
+	
 </head>
 
 <body>
 
-    
+    <main>
 
-    <script src="./js/main.js"></script>
+        <div class="left">
+
+                <div class="header">
+                <img src="./img/odin-lined.png">
+                <h1>ODIN</h1>
+                </div>
+
+                <div class="footer">
+                <h3>Photo by
+
+                    <a href="https://unsplash.com/@haliewestphoto" target="_blank" rel="noopener noreferrer">
+                    Halie West</a>
+                    on
+                    <a href="http://unsplash.com/" target="_blank" rel="noopener noreferrer">
+                        Unsplash
+                    </a>
+                </h3>
+                </div>
+            
+        </div>
+
+        <div class="right">
+
+            
+        <div class="containertext">
+            
+            
+            <div class="text">
+
+                    <p class="dstp">
+                    This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.
+                    </p> 
+                    <p class="cta">
+                    Sign up <span style="font-style: italic;">now</span> to get started
+                    </p>
+
+                
+
+                    <div class="qoute">
+
+                        <p>
+                        You <span style="font-style: italic;">know</span> you want to.
+                        </p>
+
+                    </div>
+
+                </div>
+        </div>
+
+            <div class="signup">
+
+                <div class="containersignup">
+                    
+                    <h3>Let's do this!</h3>
+
+                    <form id="signupcred" class="signupform" action="./page/page1.html">
+                        <div class="name">
+                        <div>
+                        <label for="fname">FIRST NAME:</label>
+                        <input type="text" id="fname" name="fname" placeholder="John" required>
+                        </div>
+                    
+                        <div>
+                        <label for="fname">LAST NAME:</label>
+                        <input type="text" id="lname" name="lname" placeholder="Doe" required>
+                        </div>
+                        </div>
+
+                        <div class="credentials">
+                        <div>
+                        <label for="email">EMAIL:</label>
+                        <input type="email" id="email" name="email" required="email" placeholder="JohnDoe@gmail.com">
+                        </div>
+                    
+                        <div>
+                        <label for="number">PHONE NUMBER:</label>
+                        <input type="tel" id="number" name="pnumber" placeholder="(63+) 0923151233" required>
+                        </div>
+                        </div>
+
+                         <div class="password">
+                        <div>
+                        <label for="password">PASSWORD:</label>
+                        <input type="password" id="email" name="password" required>
+                        </div>
+                    
+                        <div>
+                        <label for="cpassword">CONFIRM PASSWORD:</label required>
+                        <input type="password" id="number" name="pnumber">
+                        </div>
+                        </div>
+                    </form>
+                </div>
+
+
+
+            </div>
+
+            <div class="actions">  
+
+                <div class="containeractions">
+                    <input type="submit"  form="signupcred" value="Create Account">
+                </div>
+
+                <div class="redirect">
+
+                Already have an accout? &nbsp; <span>
+                    <a class="login" href="./page/page1.html">
+                        Log In
+                    </a>
+                </span>
+
+                </div>
+            </div>
+
+        
+
+    </main>
 
 </body>
 
